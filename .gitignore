@@ -3,3 +3,6 @@
 Config Files/ShakeTune_results/
 Config Files/*.zip
 .DS_Store
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
